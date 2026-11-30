@@ -2,7 +2,8 @@
 """Checks the case-studies repo. Exit 0 = pass, 1 = a check failed, 2 = could not run.
   - every study has the five parts in order, a case-page placeholder, and a Result labelled design intent or illustrative
   - no percentage signs, currency signs or uptime claims in the studies
-  - the README lists every study once and has one placeholder per study
+  - the README lists every study once and has one case-page entry (placeholder or link) per study
+  - no document contains an en or em dash
   - every relative link and image resolves, and every diagram picture is used somewhere
 Usage: python3 tools/check_repo.py [folder]
 """
@@ -24,20 +25,22 @@ def main():
     readme, bad = read(os.path.join(ROOT, "README.md")), []
     for f in files:
         t = read(os.path.join(sd, f))
-        if "**Matching case page on shohntpm.com:** PLACEHOLDER" not in t: bad.append(f"{f}: case-page placeholder line missing")
+        if not re.search(r"\*\*Matching case page on shohntpm\.com:\*\* (PLACEHOLDER|\[[^\]]+\]\(https://shohntpm\.com/work/[a-z-]+/\))", t): bad.append(f"{f}: the case-page line must hold a PLACEHOLDER or a link to https://shohntpm.com/work/...")
         pos = [t.find(s) for s in SECTIONS]
         if -1 in pos or pos != sorted(pos): bad.append(f"{f}: sections missing or out of order"); continue
         result = t[pos[3]:pos[4]]
         if not re.search(r"design intent|illustrative", result, re.I): bad.append(f"{f}: Result must say 'design intent' or 'illustrative'")
         if re.search(r"%|\$|uptime", t, re.I): bad.append(f"{f}: contains a percentage, currency sign or uptime claim")
         if readme.count(f"studies/{f})") < 1: bad.append(f"{f}: not listed in the README")
-    if readme.count("PLACEHOLDER (link to be added)") != len(files): bad.append(f"README must hold exactly {len(files)} case-page placeholders")
+    pages = readme.count("PLACEHOLDER (link to be added)") + len(re.findall(r"\]\(https://shohntpm\.com/work/[a-z-]+/\)", readme))
+    if pages != len(files): bad.append(f"README must hold exactly {len(files)} case-page entries (placeholder or link), found {pages}")
     used, texts = set(), []
     for dp, _, fn in os.walk(ROOT):
         if ".git" in dp.split(os.sep): continue
         for f in fn:
             if f.endswith(".md"):
                 t = read(os.path.join(dp, f)); texts.append(t)
+                if re.search("[–—]", t): bad.append(f"{os.path.relpath(os.path.join(dp, f), ROOT)}: contains an en or em dash")
                 for l in re.findall(r"\]\(([^)#]+)\)", t) + re.findall(r'src="([^"]+)"', t):
                     if l.startswith("http"): continue
                     full = os.path.normpath(os.path.join(dp, l))
