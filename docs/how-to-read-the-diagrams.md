@@ -23,4 +23,4 @@ A dashed arrow means a supporting or optional connection rather than the main fl
 
 ## Editing a diagram
 
-Each diagram is drawn from a small source file in `diagrams/src`. Edit that file, never the picture, then run `python3 tools/build_diagrams.py build` followed by `python3 tools/build_diagrams.py check`. The build needs Python 3 and Google Chrome (it renders in the background without opening a window), and the check also needs the Pillow library.
+Each diagram is drawn from a small source file in `diagrams/src`. Edit that file, never the picture, then run `python3 tools/build_diagrams.py build` followed by `python3 tools/build_diagrams.py check`. The look comes from `diagrams/theme.json`; delete that file to draw the plain white version. The build needs Python 3 and Google Chrome (it renders in the background without opening a window), and the check also needs the Pillow library.
