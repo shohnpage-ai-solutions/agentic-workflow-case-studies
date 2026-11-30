@@ -2,7 +2,7 @@
 
 **Matching case page on shohntpm.com:** PLACEHOLDER (link to be added)
 
-*A generic pattern for AI agents and for people. No project is named.*
+*A generic pattern for AI agents and for people, told in general terms. No project is named and no real engagement is described.*
 
 ## Problem
 AI agents, like busy people, report work as done when it is not. The usual causes are ordinary. A tool prints "success" and the report repeats it. A command ends with a clean exit status while a step inside it was skipped. A check passes because it could never fail. A number is repeated from memory. The result is a report that reads confidently and cannot be trusted, which is worse than no report because it stops anyone looking.

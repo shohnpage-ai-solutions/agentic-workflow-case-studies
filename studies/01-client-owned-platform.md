@@ -2,7 +2,7 @@
 
 **Matching case page on shohntpm.com:** PLACEHOLDER (link to be added)
 
-*A generic pattern. No client is named, and the details are simplified.*
+*A generic pattern, told as an illustrative scenario. No real engagement is described, no client is named, and the details are simplified.*
 
 ## Problem
 A small business ran its client portal, customer records and marketing emails on a rented software subscription. The arrangement worked, but the data lived on someone else's terms, changes depended on the vendor's roadmap, and the monthly fee never ended. The owner wanted to own the system and the data outright, without breaking the sign-in, billing and email that customers already relied on.
@@ -38,7 +38,7 @@ The work was planned as a program, not a rebuild. Each step had a plain outcome 
 
 - The owner holds the data, the accounts and the ability to change the system, rather than renting them.
 - Clients get one place to see their information, and staff get one console that works from the same records.
-- Costs become more predictable because they are no longer tied to a per-seat subscription.
+- Costs become more predictable because they are no longer tied to a monthly subscription fee.
 - AI saves routine effort without ever being the last step before a customer sees something.
 - A person can answer "who did what, and when" from the log.
 
