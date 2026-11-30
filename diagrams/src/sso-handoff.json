@@ -17,7 +17,7 @@
    "id": "tok",
    "label": "Signed handoff token\n(single use, expires in seconds)",
    "kind": "control",
-   "x": 350,
+   "x": 380,
    "y": 100,
    "w": 240,
    "h": 64
@@ -26,16 +26,16 @@
    "id": "b",
    "label": "Site B\n(trusts Site A's signature)",
    "kind": "app",
-   "x": 700,
+   "x": 720,
    "y": 100,
-   "w": 220,
+   "w": 200,
    "h": 64
   },
   {
    "id": "user",
    "label": "Visitor\n(web browser)",
    "kind": "person",
-   "x": 375,
+   "x": 405,
    "y": 330,
    "w": 190,
    "h": 64
@@ -44,18 +44,18 @@
    "id": "ver",
    "label": "Check signature,\nexpiry and first use",
    "kind": "control",
-   "x": 700,
+   "x": 720,
    "y": 260,
-   "w": 220,
+   "w": 200,
    "h": 64
   },
   {
    "id": "sess",
    "label": "New session on Site B\n(visitor is signed in)",
    "kind": "data",
-   "x": 700,
+   "x": 720,
    "y": 390,
-   "w": 220,
+   "w": 200,
    "h": 64
   }
  ],
@@ -64,8 +64,8 @@
    "from": "user",
    "to": "a",
    "label": "1. Clicks link to Site B",
-   "lx": -60,
-   "ly": 22
+   "lx": 24,
+   "ly": -46
   },
   {
    "from": "a",
@@ -77,28 +77,28 @@
    "from": "tok",
    "to": "user",
    "label": "3. Browser carries token",
-   "lx": -100,
-   "ly": -50
+   "lx": -88,
+   "ly": -2
   },
   {
    "from": "user",
    "to": "b",
    "label": "4. Shows token to Site B",
-   "lx": -60,
-   "ly": -22
+   "lx": -36,
+   "ly": -42
   },
   {
    "from": "b",
    "to": "ver",
    "label": "5. Site B checks it",
-   "lx": 66,
+   "lx": 70,
    "ly": 0
   },
   {
    "from": "ver",
    "to": "sess",
    "label": "6. Starts a session",
-   "lx": 66,
+   "lx": 70,
    "ly": 0
   }
  ]

@@ -4,36 +4,36 @@
 <rect width="960" height="520" fill="#FFFFFF"/>
 <text x="40" y="38" font-size="22" font-weight="700" fill="#111827">Single sign-on handoff</text>
 <text x="40" y="60" font-size="13" fill="#4B5563">A visitor signed in on one site moves to a second site without typing a password again.</text>
-<line x1="421.2" y1="328.0" x2="194.5" y2="170.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
-<line x1="242.0" y1="132.0" x2="344.0" y2="132.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
-<line x1="470.0" y1="166.0" x2="470.0" y2="324.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
-<line x1="520.3" y1="328.0" x2="753.8" y2="170.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
-<line x1="810.0" y1="166.0" x2="810.0" y2="254.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
-<line x1="810.0" y1="326.0" x2="810.0" y2="384.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="446.8" y1="328.0" x2="199.5" y2="170.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="242.0" y1="132.0" x2="374.0" y2="132.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="500.0" y1="166.0" x2="500.0" y2="324.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="547.3" y1="328.0" x2="767.1" y2="170.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="820.0" y1="166.0" x2="820.0" y2="254.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="820.0" y1="326.0" x2="820.0" y2="384.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
 <rect x="40" y="100" width="200" height="64" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
 <text x="140.0" y="128.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Site A</text>
 <text x="140.0" y="144.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(visitor already signed in)</text>
-<rect x="350" y="100" width="240" height="64" rx="10" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
-<text x="470.0" y="128.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Signed handoff token</text>
-<text x="470.0" y="144.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(single use, expires in seconds)</text>
-<rect x="700" y="100" width="220" height="64" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
-<text x="810.0" y="128.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Site B</text>
-<text x="810.0" y="144.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(trusts Site A's signature)</text>
-<rect x="375" y="330" width="190" height="64" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
-<text x="470.0" y="358.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Visitor</text>
-<text x="470.0" y="374.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(web browser)</text>
-<rect x="700" y="260" width="220" height="64" rx="10" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
-<text x="810.0" y="288.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Check signature,</text>
-<text x="810.0" y="304.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">expiry and first use</text>
-<rect x="700" y="390" width="220" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
-<text x="810.0" y="418.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">New session on Site B</text>
-<text x="810.0" y="434.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(visitor is signed in)</text>
-<text x="247.9" y="271.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1. Clicks link to Site B</text>
-<text x="293.0" y="122.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2. Issues token</text>
-<text x="370.0" y="195.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">3. Browser carries token</text>
-<text x="577.0" y="227.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4. Shows token to Site B</text>
-<text x="876.0" y="210.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5. Site B checks it</text>
-<text x="876.0" y="355.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6. Starts a session</text>
+<rect x="380" y="100" width="240" height="64" rx="10" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="500.0" y="128.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Signed handoff token</text>
+<text x="500.0" y="144.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(single use, expires in seconds)</text>
+<rect x="720" y="100" width="200" height="64" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+<text x="820.0" y="128.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Site B</text>
+<text x="820.0" y="144.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(trusts Site A's signature)</text>
+<rect x="405" y="330" width="190" height="64" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+<text x="500.0" y="358.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Visitor</text>
+<text x="500.0" y="374.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(web browser)</text>
+<rect x="720" y="260" width="200" height="64" rx="10" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="820.0" y="288.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Check signature,</text>
+<text x="820.0" y="304.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">expiry and first use</text>
+<rect x="720" y="390" width="200" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="820.0" y="418.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">New session on Site B</text>
+<text x="820.0" y="434.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(visitor is signed in)</text>
+<text x="347.1" y="203.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">1. Clicks link to Site B</text>
+<text x="308.0" y="122.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">2. Issues token</text>
+<text x="412.0" y="243.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">3. Browser carries token</text>
+<text x="621.2" y="207.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">4. Shows token to Site B</text>
+<text x="890.0" y="210.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">5. Site B checks it</text>
+<text x="890.0" y="355.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">6. Starts a session</text>
 <rect x="40" y="486" width="16" height="16" rx="4" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
 <text x="62" y="499" font-size="12" fill="#374151">Application or service</text>
 <rect x="242" y="486" width="16" height="16" rx="4" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>

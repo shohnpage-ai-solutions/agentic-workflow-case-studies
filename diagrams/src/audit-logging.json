@@ -72,38 +72,44 @@
   {
    "from": "act",
    "to": "app",
-   "label": "acts"
+   "label": "acts",
+   "lx": 0,
+   "ly": -10
   },
   {
    "from": "app",
    "to": "log",
-   "label": "records it"
+   "label": "records it",
+   "lx": 0,
+   "ly": -10
   },
   {
-   "from": "log",
-   "to": "alert",
-   "label": "watched by",
-   "lx": -34,
-   "ly": -16
+   "from": "alert",
+   "to": "log",
+   "label": "watches",
+   "lx": -16,
+   "ly": -14
   },
   {
-   "from": "log",
-   "to": "rev",
-   "label": "reviews",
-   "lx": 44,
-   "ly": -4
+   "from": "rev",
+   "to": "log",
+   "label": "reads",
+   "lx": -20,
+   "ly": -14
   },
   {
    "from": "log",
    "to": "arch",
    "label": "copies",
-   "lx": 40,
+   "lx": 24,
    "ly": -10
   },
   {
    "from": "alert",
    "to": "own",
-   "label": "warns"
+   "label": "warns",
+   "lx": 0,
+   "ly": -10
   }
  ]
 }
