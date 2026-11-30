@@ -1,6 +1,6 @@
 # Case study 1: Moving from a rented platform to one the client owns
 
-**Matching case page on shohntpm.com:** PLACEHOLDER (link to be added)
+**Matching case page on shohntpm.com:** [shohntpm.com/work/client-owned-platform](https://shohntpm.com/work/client-owned-platform/)
 
 *A generic pattern, told as an illustrative scenario. No real engagement is described, no client is named, and the details are simplified.*
 

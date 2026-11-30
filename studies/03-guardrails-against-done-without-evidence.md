@@ -1,6 +1,6 @@
 # Case study 3: Guardrails that stop "done" without evidence
 
-**Matching case page on shohntpm.com:** PLACEHOLDER (link to be added)
+**Matching case page on shohntpm.com:** [shohntpm.com/work/agent-guardrails](https://shohntpm.com/work/agent-guardrails/)
 
 *A generic pattern for AI agents and for people, told in general terms. No project is named and no real engagement is described.*
 

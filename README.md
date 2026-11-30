@@ -20,13 +20,13 @@ Every study has the same five parts: **Problem**, **Approach**, **Safeguards**, 
 
 ## Matching case pages
 
-Each study matches a case page on shohntpm.com, a shorter version written for a general reader. The links are placeholders to be filled in:
+Each study matches a case page on shohntpm.com, a shorter version written for a general reader. The links go live when the case pages are published:
 
 | Study | Case page |
 |---|---|
-| 1. Client-owned platform | PLACEHOLDER (link to be added) |
-| 2. AI-assisted pipeline | PLACEHOLDER (link to be added) |
-| 3. Agent guardrails | PLACEHOLDER (link to be added) |
+| 1. Client-owned platform | [Read the case page](https://shohntpm.com/work/client-owned-platform/) |
+| 2. AI-assisted pipeline | [Read the case page](https://shohntpm.com/work/ai-pipeline/) |
+| 3. Agent guardrails | [Read the case page](https://shohntpm.com/work/agent-guardrails/) |
 
 ## Reading aids
 

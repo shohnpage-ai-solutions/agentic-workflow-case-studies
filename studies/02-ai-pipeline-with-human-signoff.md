@@ -1,6 +1,6 @@
 # Case study 2: An AI-assisted pipeline with human sign-off
 
-**Matching case page on shohntpm.com:** PLACEHOLDER (link to be added)
+**Matching case page on shohntpm.com:** [shohntpm.com/work/ai-pipeline](https://shohntpm.com/work/ai-pipeline/)
 
 *Built as a runnable demo with made-up data, so every figure below comes from invented listings.*
 
