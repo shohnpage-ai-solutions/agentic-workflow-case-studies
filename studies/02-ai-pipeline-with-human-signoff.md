@@ -12,18 +12,18 @@ Anyone tracking a long list of opportunities, such as jobs, leads or vendor bids
 2. **Treat unknowns honestly.** A listing that does not state its pay is scored as neutral and flagged for a person to check. It is never silently treated as zero.
 3. **Cap risky items.** A listing with a red-flag phrase cannot rank above the lowest class, however well it matches otherwise.
 4. **Draft within limits.** Replies are drafted only for the best matches, and no more than a set number per run.
-5. **Put a person in the middle.** A draft cannot be sent until a named person approves it. A rejected or pending draft is refused, and the refusal is recorded.
-6. **Keep a tamper-evident log.** Each log line carries the hash of the line before it, so an edited or deleted line breaks the chain and shows up on verification.
+5. **Put a person in the middle.** A draft cannot be sent until an approval is recorded under a name, both in the saved state and in the audit log. A rejected or pending draft is refused, and the refusal is recorded. The demo checks that a name was entered, not who the person is.
+6. **Keep a tamper-evident log.** Each log line carries the hash of the line before it, so an edited or deleted line in the middle breaks the chain. A separate small head file records the entry count and the last line's hash, so cutting off the end or editing the last line is caught too.
 7. **Leave one slot for AI.** The drafting step is a rule-based stand-in so the demo needs no keys. A real AI model would plug in there, seeing only the listing and the profile, with its output going to the approval queue and never to a recipient.
 
 ![Job pipeline flow diagram](../diagrams/pipeline-flow.png)
 
 ## Safeguards
-- **Approval gate.** No send without a named approval, and a decision cannot be changed afterward.
+- **Approval gate.** No send without an approval recorded under a name, and a decision cannot be changed afterward. This is a workflow guard, not a security boundary: anyone who can write to the output folder can rewrite its files.
 - **Limits.** Caps on drafts and sends per run.
 - **Red-flag cap.** Risky items cannot rank high.
 - **Tamper-evident log.** Every action is recorded and the record can be verified.
-- **No network.** The demo imports nothing that could reach a network, and a test checks that.
+- **No network modules.** The demo imports no networking modules, and a test checks that.
 - **Guardrails are tested by injecting faults.** The tests try an unapproved send, a blank approver name, an edited log line and a red-flagged best match, and expect each to be stopped.
 
 ## Result
