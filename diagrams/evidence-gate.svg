@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<title>Evidence before done</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<rect width="960" height="500" fill="#FFFFFF"/>
+<text x="40" y="38" font-size="22" font-weight="700" fill="#111827">Evidence before done</text>
+<text x="40" y="60" font-size="13" fill="#4B5563">An agent's claim of done becomes a list of claims. Each one gets a check that can fail, and only evidence closes it.</text>
+<line x1="242.0" y1="142.0" x2="334.0" y2="142.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="542.0" y1="142.0" x2="634.0" y2="142.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="740.0" y1="176.0" x2="740.0" y2="294.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="638.0" y1="332.0" x2="546.0" y2="332.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="338.0" y1="332.0" x2="246.0" y2="332.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="40" y="110" width="200" height="64" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+<text x="140.0" y="138.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Agent finishes work</text>
+<text x="140.0" y="154.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(says it is done)</text>
+<rect x="340" y="110" width="200" height="64" rx="10" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="440.0" y="138.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">List each claim</text>
+<text x="440.0" y="154.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(one sentence each)</text>
+<rect x="640" y="110" width="200" height="64" rx="10" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="740.0" y="138.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Run a check</text>
+<text x="740.0" y="154.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">that can fail</text>
+<rect x="640" y="300" width="200" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="740.0" y="328.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Record the evidence</text>
+<text x="740.0" y="344.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(file, count, page)</text>
+<rect x="340" y="300" width="200" height="64" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+<text x="440.0" y="328.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Independent reviewer</text>
+<text x="440.0" y="344.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(not the author)</text>
+<rect x="40" y="300" width="200" height="64" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+<text x="140.0" y="328.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Report: verified, failed</text>
+<text x="140.0" y="344.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">or could not verify</text>
+<text x="288.0" y="134.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">splits up</text>
+<text x="588.0" y="134.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">picks a test</text>
+<text x="776.0" y="235.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">observed</text>
+<text x="592.0" y="324.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">high risk</text>
+<text x="292.0" y="324.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">confirms</text>
+<text x="40" y="88" font-size="13" font-weight="700" letter-spacing="0.6" fill="#4B5563">NO EVIDENCE, NO DONE</text>
+<rect x="40" y="466" width="16" height="16" rx="4" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+<text x="62" y="479" font-size="12" fill="#374151">Application or service</text>
+<rect x="242" y="466" width="16" height="16" rx="4" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="264" y="479" font-size="12" fill="#374151">Security or control step</text>
+<rect x="458" y="466" width="16" height="16" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="480" y="479" font-size="12" fill="#374151">Stored data</text>
+<rect x="583" y="466" width="16" height="16" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+<text x="605" y="479" font-size="12" fill="#374151">Person or device</text>
+</svg>

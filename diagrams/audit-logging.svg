@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<title>Audit logging</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+<rect width="960" height="500" fill="#FFFFFF"/>
+<text x="40" y="38" font-size="22" font-weight="700" fill="#111827">Audit logging</text>
+<text x="40" y="60" font-size="13" fill="#4B5563">Every important action leaves an entry that cannot be edited later: who, what, when, from where, and the result.</text>
+<line x1="182.0" y1="152.0" x2="274.0" y2="152.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="512.0" y1="152.0" x2="634.0" y2="152.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="693.5" y1="186.0" x2="443.8" y2="324.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="737.2" y1="186.0" x2="664.9" y2="324.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="771.2" y1="186.0" x2="836.9" y2="324.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="278.0" y1="362.0" x2="186.0" y2="362.0" stroke="#374151" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="30" y="120" width="150" height="64" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+<text x="105.0" y="148.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">User or system</text>
+<text x="105.0" y="164.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">action</text>
+<rect x="280" y="120" width="230" height="64" rx="10" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+<text x="395.0" y="148.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Application</text>
+<text x="395.0" y="164.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(writes one entry per action)</text>
+<rect x="640" y="120" width="230" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="755.0" y="148.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Append-only log</text>
+<text x="755.0" y="164.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(no edits, no deletes)</text>
+<rect x="30" y="330" width="150" height="64" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+<text x="105.0" y="358.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Owner</text>
+<text x="105.0" y="374.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(notified)</text>
+<rect x="280" y="330" width="190" height="64" rx="10" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="375.0" y="358.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Alert rules</text>
+<text x="375.0" y="374.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(unusual activity)</text>
+<rect x="560" y="330" width="170" height="64" rx="10" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+<text x="645.0" y="358.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Reviewer</text>
+<text x="645.0" y="374.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(read-only access)</text>
+<rect x="780" y="330" width="150" height="64" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="855.0" y="358.5" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Archive copy</text>
+<text x="855.0" y="374.5" font-size="13" font-weight="400" text-anchor="middle" fill="#111827">(kept elsewhere)</text>
+<text x="228.0" y="144.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">acts</text>
+<text x="573.0" y="144.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">records it</text>
+<text x="534.6" y="239.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">watched by</text>
+<text x="745.0" y="251.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">reviews</text>
+<text x="844.0" y="245.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">copies</text>
+<text x="232.0" y="354.0" font-size="12" text-anchor="middle" fill="#1F2937" stroke="#FFFFFF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">warns</text>
+<rect x="40" y="466" width="16" height="16" rx="4" fill="#DBEAFE" stroke="#1D4ED8" stroke-width="2"/>
+<text x="62" y="479" font-size="12" fill="#374151">Person or device</text>
+<rect x="200" y="466" width="16" height="16" rx="4" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+<text x="222" y="479" font-size="12" fill="#374151">Application or service</text>
+<rect x="402" y="466" width="16" height="16" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+<text x="424" y="479" font-size="12" fill="#374151">Stored data</text>
+<rect x="527" y="466" width="16" height="16" rx="4" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="549" y="479" font-size="12" fill="#374151">Security or control step</text>
+</svg>

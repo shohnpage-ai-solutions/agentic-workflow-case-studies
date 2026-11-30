@@ -1,0 +1,109 @@
+{
+ "title": "Audit logging",
+ "subtitle": "Every important action leaves an entry that cannot be edited later: who, what, when, from where, and the result.",
+ "width": 960,
+ "height": 500,
+ "nodes": [
+  {
+   "id": "act",
+   "label": "User or system\naction",
+   "kind": "person",
+   "x": 30,
+   "y": 120,
+   "w": 150,
+   "h": 64
+  },
+  {
+   "id": "app",
+   "label": "Application\n(writes one entry per action)",
+   "kind": "app",
+   "x": 280,
+   "y": 120,
+   "w": 230,
+   "h": 64
+  },
+  {
+   "id": "log",
+   "label": "Append-only log\n(no edits, no deletes)",
+   "kind": "data",
+   "x": 640,
+   "y": 120,
+   "w": 230,
+   "h": 64
+  },
+  {
+   "id": "own",
+   "label": "Owner\n(notified)",
+   "kind": "person",
+   "x": 30,
+   "y": 330,
+   "w": 150,
+   "h": 64
+  },
+  {
+   "id": "alert",
+   "label": "Alert rules\n(unusual activity)",
+   "kind": "control",
+   "x": 280,
+   "y": 330,
+   "w": 190,
+   "h": 64
+  },
+  {
+   "id": "rev",
+   "label": "Reviewer\n(read-only access)",
+   "kind": "person",
+   "x": 560,
+   "y": 330,
+   "w": 170,
+   "h": 64
+  },
+  {
+   "id": "arch",
+   "label": "Archive copy\n(kept elsewhere)",
+   "kind": "data",
+   "x": 780,
+   "y": 330,
+   "w": 150,
+   "h": 64
+  }
+ ],
+ "edges": [
+  {
+   "from": "act",
+   "to": "app",
+   "label": "acts"
+  },
+  {
+   "from": "app",
+   "to": "log",
+   "label": "records it"
+  },
+  {
+   "from": "log",
+   "to": "alert",
+   "label": "watched by",
+   "lx": -34,
+   "ly": -16
+  },
+  {
+   "from": "log",
+   "to": "rev",
+   "label": "reviews",
+   "lx": 44,
+   "ly": -4
+  },
+  {
+   "from": "log",
+   "to": "arch",
+   "label": "copies",
+   "lx": 40,
+   "ly": -10
+  },
+  {
+   "from": "alert",
+   "to": "own",
+   "label": "warns"
+  }
+ ]
+}

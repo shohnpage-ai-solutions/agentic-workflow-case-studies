@@ -1,0 +1,105 @@
+{
+ "title": "Single sign-on handoff",
+ "subtitle": "A visitor signed in on one site moves to a second site without typing a password again.",
+ "width": 960,
+ "height": 520,
+ "nodes": [
+  {
+   "id": "a",
+   "label": "Site A\n(visitor already signed in)",
+   "kind": "app",
+   "x": 40,
+   "y": 100,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "tok",
+   "label": "Signed handoff token\n(single use, expires in seconds)",
+   "kind": "control",
+   "x": 350,
+   "y": 100,
+   "w": 240,
+   "h": 64
+  },
+  {
+   "id": "b",
+   "label": "Site B\n(trusts Site A's signature)",
+   "kind": "app",
+   "x": 700,
+   "y": 100,
+   "w": 220,
+   "h": 64
+  },
+  {
+   "id": "user",
+   "label": "Visitor\n(web browser)",
+   "kind": "person",
+   "x": 375,
+   "y": 330,
+   "w": 190,
+   "h": 64
+  },
+  {
+   "id": "ver",
+   "label": "Check signature,\nexpiry and first use",
+   "kind": "control",
+   "x": 700,
+   "y": 260,
+   "w": 220,
+   "h": 64
+  },
+  {
+   "id": "sess",
+   "label": "New session on Site B\n(visitor is signed in)",
+   "kind": "data",
+   "x": 700,
+   "y": 390,
+   "w": 220,
+   "h": 64
+  }
+ ],
+ "edges": [
+  {
+   "from": "user",
+   "to": "a",
+   "label": "1. Clicks link to Site B",
+   "lx": -60,
+   "ly": 22
+  },
+  {
+   "from": "a",
+   "to": "tok",
+   "label": "2. Issues token",
+   "ly": -10
+  },
+  {
+   "from": "tok",
+   "to": "user",
+   "label": "3. Browser carries token",
+   "lx": -100,
+   "ly": -50
+  },
+  {
+   "from": "user",
+   "to": "b",
+   "label": "4. Shows token to Site B",
+   "lx": -60,
+   "ly": -22
+  },
+  {
+   "from": "b",
+   "to": "ver",
+   "label": "5. Site B checks it",
+   "lx": 66,
+   "ly": 0
+  },
+  {
+   "from": "ver",
+   "to": "sess",
+   "label": "6. Starts a session",
+   "lx": 66,
+   "ly": 0
+  }
+ ]
+}

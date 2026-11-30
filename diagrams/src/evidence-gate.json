@@ -1,0 +1,98 @@
+{
+ "title": "Evidence before done",
+ "subtitle": "An agent's claim of done becomes a list of claims. Each one gets a check that can fail, and only evidence closes it.",
+ "width": 960,
+ "height": 500,
+ "nodes": [
+  {
+   "id": "agent",
+   "label": "Agent finishes work\n(says it is done)",
+   "kind": "app",
+   "x": 40,
+   "y": 110,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "claims",
+   "label": "List each claim\n(one sentence each)",
+   "kind": "control",
+   "x": 340,
+   "y": 110,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "check",
+   "label": "Run a check\nthat can fail",
+   "kind": "control",
+   "x": 640,
+   "y": 110,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "evidence",
+   "label": "Record the evidence\n(file, count, page)",
+   "kind": "data",
+   "x": 640,
+   "y": 300,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "review",
+   "label": "Independent reviewer\n(not the author)",
+   "kind": "person",
+   "x": 340,
+   "y": 300,
+   "w": 200,
+   "h": 64
+  },
+  {
+   "id": "report",
+   "label": "Report: verified, failed\nor could not verify",
+   "kind": "app",
+   "x": 40,
+   "y": 300,
+   "w": 200,
+   "h": 64
+  }
+ ],
+ "edges": [
+  {
+   "from": "agent",
+   "to": "claims",
+   "label": "splits up"
+  },
+  {
+   "from": "claims",
+   "to": "check",
+   "label": "picks a test"
+  },
+  {
+   "from": "check",
+   "to": "evidence",
+   "label": "observed",
+   "lx": 36,
+   "ly": 0
+  },
+  {
+   "from": "evidence",
+   "to": "review",
+   "label": "high risk"
+  },
+  {
+   "from": "review",
+   "to": "report",
+   "label": "confirms"
+  }
+ ],
+ "notes": [
+  {
+   "text": "NO EVIDENCE, NO DONE",
+   "x": 40,
+   "y": 88
+  }
+ ]
+}

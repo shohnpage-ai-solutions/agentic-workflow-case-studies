@@ -1,0 +1,142 @@
+{
+ "title": "Client portal",
+ "subtitle": "Clients and staff reach the same records through separate front doors, and one set of business rules sits behind both.",
+ "width": 960,
+ "height": 520,
+ "nodes": [
+  {
+   "id": "client",
+   "label": "Client\n(web browser)",
+   "kind": "person",
+   "x": 30,
+   "y": 130,
+   "w": 140,
+   "h": 64
+  },
+  {
+   "id": "staff",
+   "label": "Staff member\n(web browser)",
+   "kind": "person",
+   "x": 30,
+   "y": 320,
+   "w": 140,
+   "h": 64
+  },
+  {
+   "id": "portal",
+   "label": "Client portal\n(what clients see)",
+   "kind": "app",
+   "x": 240,
+   "y": 130,
+   "w": 170,
+   "h": 64
+  },
+  {
+   "id": "admin",
+   "label": "Admin console\n(what staff see)",
+   "kind": "app",
+   "x": 240,
+   "y": 320,
+   "w": 170,
+   "h": 64
+  },
+  {
+   "id": "api",
+   "label": "Application service\n(business rules)",
+   "kind": "app",
+   "x": 520,
+   "y": 225,
+   "w": 170,
+   "h": 64
+  },
+  {
+   "id": "guard",
+   "label": "Sign-in and\naccess checks",
+   "kind": "control",
+   "x": 520,
+   "y": 90,
+   "w": 170,
+   "h": 56
+  },
+  {
+   "id": "db",
+   "label": "Database\n(accounts, records)",
+   "kind": "data",
+   "x": 790,
+   "y": 140,
+   "w": 140,
+   "h": 64
+  },
+  {
+   "id": "files",
+   "label": "File storage\n(documents)",
+   "kind": "data",
+   "x": 790,
+   "y": 310,
+   "w": 140,
+   "h": 64
+  },
+  {
+   "id": "mail",
+   "label": "Email service\n(notices)",
+   "kind": "external",
+   "x": 520,
+   "y": 400,
+   "w": 170,
+   "h": 60
+  }
+ ],
+ "edges": [
+  {
+   "from": "client",
+   "to": "portal",
+   "label": "uses"
+  },
+  {
+   "from": "staff",
+   "to": "admin",
+   "label": "uses"
+  },
+  {
+   "from": "portal",
+   "to": "api",
+   "label": "requests",
+   "ly": -16
+  },
+  {
+   "from": "admin",
+   "to": "api",
+   "label": "requests",
+   "ly": 26
+  },
+  {
+   "from": "api",
+   "to": "guard",
+   "label": "asks first",
+   "dashed": true,
+   "lx": 28,
+   "ly": 0
+  },
+  {
+   "from": "api",
+   "to": "db",
+   "label": "reads, writes",
+   "ly": -14,
+   "lx": -6
+  },
+  {
+   "from": "api",
+   "to": "files",
+   "label": "documents",
+   "ly": 26,
+   "lx": -6
+  },
+  {
+   "from": "api",
+   "to": "mail",
+   "label": "notices",
+   "lx": 36,
+   "ly": 0
+  }
+ ]
+}
