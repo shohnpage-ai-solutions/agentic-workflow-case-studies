@@ -35,7 +35,7 @@ Each study matches a case page on shohntpm.com, a shorter version written for a 
 
 ## Diagrams
 
-The diagrams are in [diagrams](diagrams), each with its source file in `diagrams/src`. They were drawn for the companion repositories `solution-architecture-gallery` and `job-pipeline-automation-concept`, and copied here so this repo stands on its own.
+The diagrams are in [diagrams](diagrams), each with its source file in `diagrams/src`. They were drawn for companion repositories in this series and copied here so this repo stands on its own. If a diagram changes, change its source file and rebuild it, rather than editing the picture.
 
 ## Check the repo
 
@@ -43,7 +43,7 @@ The diagrams are in [diagrams](diagrams), each with its source file in `diagrams
 python3 tools/check_repo.py
 ```
 
-This confirms every study has its five parts and a case-page placeholder, results are labelled as design intent or illustrative, no figures such as percentages or uptime appear, every diagram is used, and every link and image resolves.
+This confirms every study has its five parts and a case-page line (a placeholder or a link), each Result is labelled as design intent or illustrative, the studies contain no percentage signs, currency signs or uptime claims, no document contains a long dash, every diagram is used, and every link and image resolves. It checks the studies for figures, not the other documents.
 
 ## About the data
 
