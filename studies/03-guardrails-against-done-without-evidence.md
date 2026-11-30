@@ -23,7 +23,7 @@ The aim was to make "done" a claim that has to be earned, and to make the gaps v
 
 ## Safeguards
 - **Claims table in every report.** Claim, check, evidence, observed or assumed, result.
-- **A failing control.** A test must be seen to fail on the broken version, and the way to reproduce that failure is recorded.
+- **A test that has failed on purpose.** A test counts only after it has been seen to fail on the broken version, and the way to reproduce that failure is recorded.
 - **Distinct outcomes.** "Could not look" has its own wording and its own exit status.
 - **Independent review.** Different eyes on anything high-risk, briefed with the question and never the answer.
 - **Limits, logs and sign-off.** The wider guardrails apply as well: limits on what the agent may do, a log of what it did, and a named person approving anything outward or irreversible.
@@ -47,6 +47,6 @@ An invented example of the claims table:
 - **A message from a tool is not evidence.** Look at what was produced.
 - **An empty result is ambiguous.** Prove the search can find something before trusting that it found nothing.
 - **A check that has never failed is an assumption.** Make it fail once, on purpose.
-- **Evidence that something did not happen is not permission for it to happen.** Justify settings by what the code can handle.
-- **Ask what one unit of a number is.** Counting lines is not counting events.
-- **Briefs are source.** Do not hand a reviewer the answer you want them to find.
+- **Not having seen a problem is not permission for it.** If a setting lets another system make its own choices, base it on what your code can safely handle, not on what you have seen so far.
+- **Know what you are counting.** Before quoting a number, say what one unit of it is. A count of log lines is not a count of events.
+- **Written instructions can carry mistakes too.** Review any code or claim you put in a brief, and tell a reviewer what to examine, not what you expect them to find.
