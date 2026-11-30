@@ -29,7 +29,7 @@ Anyone tracking a long list of opportunities, such as jobs, leads or vendor bids
 ## Result
 **Illustrative: these figures come from the demo's made-up data and are not a real outcome.**
 
-- Twelve invented listings sorted into four in class A, four in class B and four in class C. The sample was tuned so the ranking shows a spread. A first draft of the data put four listings at a perfect score and one flagged listing in class B, which showed the rubric was too generous. Fixing it was a rubric change, not a data change.
+- Twelve invented listings sorted into four in class A, four in class B and four in class C. A test checks that the sample spreads across all three classes.
 - Five drafts were made, which is the limit for a run, even though more listings qualified.
 - A simulated reviewer approved four drafts and rejected one. An attempt to send the rejected draft was refused and logged.
 - The audit log verified as intact at the end of the run.
