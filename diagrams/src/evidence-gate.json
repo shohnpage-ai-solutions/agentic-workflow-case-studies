@@ -2,7 +2,7 @@
  "title": "Evidence before done",
  "subtitle": "An agent's claim of done becomes a list of claims. Each one gets a check that can fail, and only evidence closes it.",
  "width": 960,
- "height": 500,
+ "height": 520,
  "nodes": [
   {
    "id": "agent",
@@ -36,7 +36,7 @@
    "label": "Record the evidence\n(file, count, page)",
    "kind": "data",
    "x": 640,
-   "y": 300,
+   "y": 280,
    "w": 200,
    "h": 64
   },
@@ -44,8 +44,8 @@
    "id": "review",
    "label": "Independent reviewer\n(not the author)",
    "kind": "person",
-   "x": 340,
-   "y": 300,
+   "x": 640,
+   "y": 410,
    "w": 200,
    "h": 64
   },
@@ -53,8 +53,8 @@
    "id": "report",
    "label": "Report: verified, failed\nor could not verify",
    "kind": "app",
-   "x": 40,
-   "y": 300,
+   "x": 340,
+   "y": 280,
    "w": 200,
    "h": 64
   }
@@ -63,29 +63,44 @@
   {
    "from": "agent",
    "to": "claims",
-   "label": "splits up"
+   "label": "splits up",
+   "lx": 0,
+   "ly": -10
   },
   {
    "from": "claims",
    "to": "check",
-   "label": "picks a test"
+   "label": "picks a test",
+   "lx": 0,
+   "ly": -10
   },
   {
    "from": "check",
    "to": "evidence",
    "label": "observed",
-   "lx": 36,
-   "ly": 0
-  },
-  {
-   "from": "evidence",
-   "to": "review",
-   "label": "high risk"
+   "lx": -36,
+   "ly": -2
   },
   {
    "from": "review",
    "to": "report",
-   "label": "confirms"
+   "label": "confirms",
+   "lx": 8,
+   "ly": -18
+  },
+  {
+   "from": "evidence",
+   "to": "report",
+   "label": "lower risk",
+   "lx": 0,
+   "ly": -10
+  },
+  {
+   "from": "evidence",
+   "to": "review",
+   "label": "high risk",
+   "lx": -36,
+   "ly": -2
   }
  ],
  "notes": [
