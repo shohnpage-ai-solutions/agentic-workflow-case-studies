@@ -17,4 +17,7 @@ Plain-English meanings for the terms used in the case studies.
 | **Token** | A small signed message that proves something, for example that a visitor was already signed in. Good ones expire quickly and work only once. |
 | **Stand-in** | A simple placeholder for a part that would normally be an AI model, used so a demo runs without accounts or keys. |
 | **Append-only** | A record you can add to but never edit or delete. |
+| **Tamper-evident** | Built so that changing or removing an entry can be detected, though not necessarily prevented. |
+| **Hash chain** | Each log entry carries a short fingerprint (a hash) of the entry before it, so an edit breaks the chain. |
+| **Brief** | The written instructions given to a person or an agent before they start a task. |
 | **Could not verify** | An honest result meaning a check could not be run. It is neither a pass nor a failure and is reported as its own outcome. |
