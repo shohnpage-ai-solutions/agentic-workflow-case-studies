@@ -8,9 +8,9 @@ Short case studies showing how AI agents fit into business workflows, with diagr
 
 | Study | In one line |
 |---|---|
-| [<img src="diagrams/client-portal.png" width="240" alt="Client portal diagram">](studies/01-client-owned-platform.md) | **[1. Moving from a rented platform to one the client owns](studies/01-client-owned-platform.md)**: a portal, records and email under the client's own control, with AI help inside the same rules as people |
-| [<img src="diagrams/pipeline-flow.png" width="240" alt="Job pipeline flow diagram">](studies/02-ai-pipeline-with-human-signoff.md) | **[2. An AI-assisted pipeline with human sign-off](studies/02-ai-pipeline-with-human-signoff.md)**: automation sorts and drafts, a named person approves, every step is logged |
-| [<img src="diagrams/evidence-gate.png" width="240" alt="Evidence before done diagram">](studies/03-guardrails-against-done-without-evidence.md) | **[3. Guardrails that stop "done" without evidence](studies/03-guardrails-against-done-without-evidence.md)**: how to make a claim of done earn its place |
+| [<img src="diagrams/client-portal.png" width="240" alt="Client portal diagram">](studies/client-owned-platform.md) | **[1. Moving from a rented platform to one the client owns](studies/client-owned-platform.md)**: a portal, records and email under the client's own control, with AI help inside the same rules as people |
+| [<img src="diagrams/pipeline-flow.png" width="240" alt="Job pipeline flow diagram">](studies/ai-pipeline-with-human-signoff.md) | **[2. An AI-assisted pipeline with human sign-off](studies/ai-pipeline-with-human-signoff.md)**: automation sorts and drafts, a named person approves, every step is logged |
+| [<img src="diagrams/evidence-gate.png" width="240" alt="Evidence before done diagram">](studies/guardrails-against-done-without-evidence.md) | **[3. Guardrails that stop "done" without evidence](studies/guardrails-against-done-without-evidence.md)**: how to make a claim of done earn its place |
 
 ## How each study is laid out
 
